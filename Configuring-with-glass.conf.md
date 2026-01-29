@@ -1,5 +1,3 @@
-# Configuring with `glass.conf`
-
 This page documents the available commands and syntax used in `glass.conf`.
 
 [View the example glass.conf](https://github.com/vpabjan/glass/blob/main/extra/glass.conf)
