@@ -1,3 +1,5 @@
 Welcome to the glass wiki!
 
-[Configuring with glass.conf](https://github.com/vpabjan/glass/wiki/Configuring-with-glass.conf)
+## Configuration
+- [Configuring glass.conf(5)](https://github.com/vpabjan/glass/wiki/Configuring-with-glass.conf)
+- [Configuring rc.sh(5)](https://github.com/vpabjan/glass/wiki/Configuring-rc.sh(5))
