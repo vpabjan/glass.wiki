@@ -2,6 +2,8 @@
 
 This page documents the available commands and syntax used in `glass.conf`.
 
+[View the example glass.conf](https://github.com/vpabjan/glass/blob/main/extra/glass.conf)
+
 ---
 
 ## Commands
@@ -45,9 +47,9 @@ This page documents the available commands and syntax used in `glass.conf`.
 | -------------- | -------------- | ---------------------- | ---------------------------------- |
 | suprbind       | action         | command                | `suprbind >> Return dmenu_run`     |
 | display        | add            | name                   | `display add HDMI`                 |
-| display        | x              | x position (pixels)    | `display x 0`                      |
-| display        | y              | y position (pixels)    | `display y 0`                      |
-| display        | w              | width (pixels)         | `display w 1920`                   |
-| display        | h              | height (pixels)        | `display h 1080`                   |
+| --             | x              | x position (pixels)    | `display x 0`                      |
+| --             | y              | y position (pixels)    | `display y 0`                      |
+| --             | w              | width (pixels)         | `display w 1920`                   |
+| --             | h              | height (pixels)        | `display h 1080`                   |
 | warp_pointer   | yes / no       | —                      | `warp_pointer no`                  |
 | do_rc          | yes / no       | —                      | `do_rc yes`                        |
