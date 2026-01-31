@@ -4,47 +4,7 @@ This page documents the available commands and syntax used in `glass.conf`.
 
 ---
 
-## Commands
-
-- **suprbind**  
-  Binds an action to a key, combined with the mod key.
-
-- **display**  
-  Creates a new display or modifies the properties of the most recently created display, depending on the first argument.
-
-- **do_rc**  
-  Do we run rc.sh?
-
-- **log_windows**  
-  Do we log new clients into ~/.glass/log ?
-
-- **warp_pointer**  
-  Controls cursor warping behavior.
-
-  When enabled, the cursor is warped to the center of a window when:
-  - a new window is opened in the current workspace
-  - a workspace switch occurs
-
-
-
----
-
-## suprbind actions
-
-| Action           | Symbol |
-| ---------------- | ------ |
-| Spawn            | `>>`   |
-| Close window     | `<<`   |
-| Exit glass       | `<<<`  |
-| Cycle windows    | `cycle` |
-| Switch workspace | `1`, `2`, `3`, … |
-| Toggle panel     | `panel` |
-
-> Workspace numbers correspond to their numeric index.
-
----
-
-## General command syntax
+# General command syntax
 
 | Command        | First argument | Second argument        | Example usage                      |
 | -------------- | -------------- | ---------------------- | ---------------------------------- |
@@ -63,3 +23,58 @@ This page documents the available commands and syntax used in `glass.conf`.
 | warp_pointer   | yes / no       | —                      | `warp_pointer no`                  |
 | do_rc          | yes / no       | —                      | `do_rc yes`                        |
 | log_windows    | yes / no       | —                      | `log_windows no`                   |
+
+---
+
+# Commands
+
+- **suprbind** ## `<action> <key> (command)`\
+  Binds an action to a key, combined with the mod key.
+
+- **display** `<argument> <value>`\
+  Creates a new display or modifies the properties of the most recently created display, depending on the first argument.
+
+- **do_rc** `yes/no`\
+  Do we run rc.sh?
+
+- **log_windows** `yes/no`\
+  Do we log info on clients into ~/.glass/log ?
+
+- **warp_pointer** `yes/no`\
+  Controls cursor warping behavior.\
+
+  When enabled, the cursor is warped to the center of a window when:
+  - a new window is opened in the current viewport
+  - a viewport switch occurs
+
+
+
+---
+
+## suprbind `<action> <key> (command)`
+
+We use suprbind to bind keys to actions. When a key is bound the keybind is used by pressing that key alongside the super key. We use suprbind for wm actions. 
+
+### actions
+
+| Action              | Symbol |
+| ------------------- | ------ |
+| Spawn               | `>>`   |
+| Close window        | `<<`   |
+| Exit glass          | `<<<`  |
+| Cycle windows       | `cycle` |
+| Fullscreen focused  | `fullscreen` |
+| Switch viewport    | `1`, `2`, `3`, … |
+| Toggle panel        | `panel` |
+
+> Viewport numbers correspond to their numeric index.
+
+> To send a window to a viewport use the `shift` key alongside the viewport number key.
+
+## display `<argument> <value>`
+
+When configuring a display, one must first be added with `display add <name>`. After that your newly created display is selected, and each new display configuration change is done to it, up until you add another display.\
+The `x`, `y`, `w` and `h` arguments correspond to display position on the X axis, display position on the Y axis, display width and display height respectively. \
+The `top`, `bottom`, `left` and `right` arguments are used to set gaps from the edge of the display.
+
+
