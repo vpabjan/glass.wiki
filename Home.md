@@ -1,4 +1,5 @@
-Welcome to the Glass wiki! Here you may find all the articles necessary for you to set up Glass in whichever way you want and perhaps something more!
+Welcome to the **Glass** wiki!\
+Here you may find all the articles necessary for you to set up Glass in whichever way you want and perhaps something more!
 
 ## Glass
 - [Dependencies](https://github.com/vpabjan/glass/wiki/Dependencies)
