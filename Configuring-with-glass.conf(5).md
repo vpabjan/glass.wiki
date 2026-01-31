@@ -56,8 +56,8 @@ This page documents the available commands and syntax used in `glass.conf`.
 | —              | h              | height (pixels)        | `display h 1080`                   |
 | —              | top            | gap on top (pixels)    | `display top 96`                   |
 | —              | bottom         | gap on bottom (pixels) | `display bottom 48`                |
-| —              | left           | width (pixels)         | `display left 48`                  |
-| —              | right          | height (pixels)        | `display right 48`                 |
+| —              | left           | gap on left (pixels)   | `display left 48`                  |
+| —              | right          | gap on right (pixels)  | `display right 48`                 |
 | —              | nogaps         | —                      | `display nogaps`                   |
 | —              | primary        | —                      | `display primary`                  |
 | warp_pointer   | yes / no       | —                      | `warp_pointer no`                  |
