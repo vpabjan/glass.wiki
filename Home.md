@@ -2,9 +2,16 @@ Welcome to the glass wiki!
 
 ---
 
-## Glass
+# Glass
 - [Dependencies](https://github.com/vpabjan/glass/wiki/Dependencies)
+- [Maintaining Glass](https://github.com/vpabjan/glass/wiki/Maintaining-glass(1))
+
+---
+
+## Installing glass
+
 - [Installing Glass](https://github.com/vpabjan/glass/wiki/Installing-Glass)
+- [Next steps (after installation)](https://github.com/vpabjan/glass/wiki/Next-steps)
 
 ---
 
