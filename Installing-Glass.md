@@ -31,6 +31,4 @@ That is all. After that your display manager should recognize glass as an XSessi
 
 ## Next steps
 
-Now configure glass before using it (or it will be useless), check out:
-- [Configuring glass.conf(5)](https://github.com/vpabjan/glass/wiki/Configuring-with-glass.conf(5)) 
-- [Configuring rc.sh(5)](https://github.com/vpabjan/glass/wiki/Configuring-rc.sh(5)) (if you intend on using rc.sh) 
+Now configure glass before using it (or it will be useless), check out: [Next steps](https://github.com/vpabjan/glass/wiki/Next-steps)
