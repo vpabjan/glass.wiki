@@ -13,7 +13,10 @@ This page documents the available commands and syntax used in `glass.conf`.
   Creates a new display or modifies the properties of the most recently created display, depending on the first argument.
 
 - **do_rc**  
-  Executes the `~/.glass/rc.sh` script on startup.
+  Do we run rc.sh?
+
+- **log_windows**  
+  Do we log new clients into ~/.glass/log ?
 
 - **warp_pointer**  
   Controls cursor warping behavior.
@@ -21,6 +24,8 @@ This page documents the available commands and syntax used in `glass.conf`.
   When enabled, the cursor is warped to the center of a window when:
   - a new window is opened in the current workspace
   - a workspace switch occurs
+
+
 
 ---
 
@@ -49,5 +54,12 @@ This page documents the available commands and syntax used in `glass.conf`.
 | --             | y              | y position (pixels)    | `display y 0`                      |
 | --             | w              | width (pixels)         | `display w 1920`                   |
 | --             | h              | height (pixels)        | `display h 1080`                   |
+| --             | top            | gap on top (pixels)    | `display top 96`                   |
+| --             | bottom         | gap on bottom (pixels) | `display bottom 48`                |
+| --             | left           | width (pixels)         | `display left 48`                  |
+| --             | right          | height (pixels)        | `display right 48`                 |
+| --             | nogaps         | —                      | `display nogaps`                   |
+| --             | primary        | —                      | `display primary`                  |
 | warp_pointer   | yes / no       | —                      | `warp_pointer no`                  |
 | do_rc          | yes / no       | —                      | `do_rc yes`                        |
+| log_windows    | yes / no       | —                      | `log_windows no`                   |
