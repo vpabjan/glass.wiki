@@ -42,7 +42,7 @@ picom &
 # Launch a notification daemon so we don't miss anything
 dunst &
 
-# Set up keyboard map (US and CZ here, customize to your need)
+# Set up keyboard map (US and CZ here, customize to your need, if you use the US xkbmap this isn't necessary)
 setxkbmap -layout us,cz -variant ,qwerty -option grp:alt_shift_toggle
 
 ```
