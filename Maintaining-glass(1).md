@@ -1,0 +1,2 @@
+Glass is installed into /bin/glass by the install.sh script. To update glass at any time `update-glass` may be used. If your version is stable there is no need to update, however it is recommended so as to get new features and receive bug fixes. Glass shall be configured by the file `~/.glass/glass.conf` and you can read the [Configuring glass.conf(5)](https://github.com/vpabjan/glass/wiki/Configuring-with-glass.conf(5)) page. 
+
