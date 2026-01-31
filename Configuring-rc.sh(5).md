@@ -1,11 +1,12 @@
-This page is dedicated to the configuration of **rc.sh(5)** and tips on how to use it.
+\This page is dedicated to the configuration of **rc.sh(5)** and tips on how to use it.
 
 The **rc.sh(5)** file shall be located at `$HOME/.glass/rc.sh` and has to have the execute permission bit set.\
 → _This is done with `chmod +x ~/.glass/rc.sh`_\
 
-**rc.sh(5)** serves to set up the user's environment according to their needs, it is a simple shell script ran by `/bin/sh`
+**rc.sh(5)** serves to set up the user's environment according to their needs, it is a simple shell script ran by `/bin/sh`.\
+Glass runs rc.sh after reading [glass.conf(5)](https://github.com/vpabjan/glass/wiki/Configuring-with-glass.conf(5)) (if it is told so). 
 
-Glass runs rc.sh after reading [glass.conf(5)](https://github.com/vpabjan/glass/wiki/Configuring-with-glass.conf(5)). Example usages of **rc.sh** include:
+Example usages of **rc.sh** include:
 - Setting wallpapers
 - Running bars/panels
 - Running compositors
