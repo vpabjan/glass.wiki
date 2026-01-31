@@ -17,11 +17,9 @@ chmod +x install.sh
 # Build glass and glassbg
 ./build.sh
 
-# Install glass
-./install.sh
-# or (for a system-wide install)
+# Install glass (system-wide install)
 sudo ./install.sh 
-# or (for a system-wide install for non sudo users)
+# or (system-wide install for non sudo users)
 doas ./install.sh 
 ```
 
