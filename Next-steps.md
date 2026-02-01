@@ -7,7 +7,7 @@ Check out these pages to configure Glass properly before using it:
 
 ---
 
-## External customizations
+## External customization
 
 ### Compositing
 
@@ -24,6 +24,8 @@ The recommended bar to use is **polybar**, however **xfce4-panel** should work, 
 ### Wallpapers
 
 You may use `glassbg` which is installed with glass or **feh** which we recommend. Otherwise anything that just sets the root window's background will suffice. You may also use **xlivebg**. 
+
+---
 
 ### Notification daemons
 
