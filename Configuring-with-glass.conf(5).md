@@ -28,7 +28,7 @@ This page documents the available commands and syntax used in `glass.conf`.
 
 # Commands
 
-- **suprbind** ## `<action> <key> (command)`\
+- **suprbind** `<action> <key> (command)`\
   Binds an action to a key, combined with the mod key.
 
 - **display** `<argument> <value>`\
