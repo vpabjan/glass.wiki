@@ -1,4 +1,4 @@
-\This page is dedicated to the configuration of **rc.sh(5)** and tips on how to use it.
+This page is dedicated to the configuration of **rc.sh(5)** and tips on how to use it.
 
 The **rc.sh(5)** file shall be located at `$HOME/.glass/rc.sh` and has to have the execute permission bit set.\
 → _This is done with `chmod +x ~/.glass/rc.sh`_\
