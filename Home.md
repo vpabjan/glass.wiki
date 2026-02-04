@@ -4,6 +4,7 @@ Here you may find all the articles necessary for you to set up Glass in whicheve
 ## Glass
 - [Dependencies](https://github.com/vpabjan/glass/wiki/Dependencies)
 - [Maintaining Glass](https://github.com/vpabjan/glass/wiki/Maintaining-glass(1))
+- [Viewports](https://github.com/vpabjan/glass/wiki/Viewports)
 
 ## Installing Glass
 
