@@ -1,6 +1,6 @@
 # Glass
  - [Dependencies](https://github.com/vpabjan/glass/wiki/Dependencies)
- - [Maintaining glass](https://github.com/vpabjan/glass/wiki/Maintaining-glass(1))
+ - [Maintaining Glass](https://github.com/vpabjan/glass/wiki/Maintaining-glass(1))
  - [Viewports](https://github.com/vpabjan/glass/wiki/Viewports)
  - Installing Glass
    - [Installing Glass](https://github.com/vpabjan/glass/wiki/Installing-Glass)
