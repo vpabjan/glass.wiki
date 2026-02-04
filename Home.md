@@ -1,7 +1,7 @@
 Welcome to the **Glass** wiki!\
 Here you may find all the articles necessary for you to set up Glass in whichever way you want and perhaps something more!
 
-## Glass
+# Glass
 - [Dependencies](https://github.com/vpabjan/glass/wiki/Dependencies)
 - [Maintaining Glass](https://github.com/vpabjan/glass/wiki/Maintaining-glass(1))
 - [Viewports](https://github.com/vpabjan/glass/wiki/Viewports)
