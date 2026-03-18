@@ -58,14 +58,16 @@ We use suprbind to bind keys to actions. When a key is bound the keybind is used
 ### actions
 
 | Action              | Symbol |
-| ------------------- | ------ |
-| Spawn               | `>>`   |
-| Close window        | `<<`   |
-| Exit glass          | `<<<`  |
-| Cycle windows       | `cycle` |
-| Fullscreen focused  | `fullscreen` |
-| Switch viewport    | `1`, `2`, `3`, … |
-| Toggle panel        | `panel` |
+| ------------------------- | ------ |
+| Spawn                     | `>>`   |
+| Close window              | `<<`   |
+| Exit glass                | `<<<`  |
+| Cycle windows             | `cycle` |
+| Maximize focused  (mono)  | `panel` |
+| Fullscreen focused        | `fullscreen` |
+| Switch viewport           | `1`, `2`, `3`, … |
+| Toggle panel              | `panel` |
+
 
 > Viewport numbers correspond to their numeric index.
 
