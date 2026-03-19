@@ -6,23 +6,25 @@ This page documents the available commands and syntax used in `glass.conf`.
 
 # General command syntax
 
-| Command        | First argument | Second argument        | Example usage                      |
-| -------------- | -------------- | ---------------------- | ---------------------------------- |
-| suprbind       | action         | command                | `suprbind >> Return dmenu_run`     |
-| display        | add            | name                   | `display add HDMI`                 |
-| —              | x              | x position (pixels)    | `display x 0`                      |
-| —              | y              | y position (pixels)    | `display y 0`                      |
-| —              | w              | width (pixels)         | `display w 1920`                   |
-| —              | h              | height (pixels)        | `display h 1080`                   |
-| —              | top            | gap on top (pixels)    | `display top 96`                   |
-| —              | bottom         | gap on bottom (pixels) | `display bottom 48`                |
-| —              | left           | gap on left (pixels)   | `display left 48`                  |
-| —              | right          | gap on right (pixels)  | `display right 48`                 |
-| —              | nogaps         | —                      | `display nogaps`                   |
-| —              | primary        | —                      | `display primary`                  |
-| warp_pointer   | yes / no       | —                      | `warp_pointer no`                  |
-| do_rc          | yes / no       | —                      | `do_rc yes`                        |
-| log_windows    | yes / no       | —                      | `log_windows no`                   |
+| Command           | First argument | Second argument        | Example usage                      |
+| ----------------- | -------------- | ---------------------- | ---------------------------------- |
+| suprbind          | action         | command                | `suprbind >> Return dmenu_run`     |
+| display           | add            | name                   | `display add HDMI`                 |
+| —                 | x              | x position (pixels)    | `display x 0`                      |
+| —                 | y              | y position (pixels)    | `display y 0`                      |
+| —                 | w              | width (pixels)         | `display w 1920`                   |
+| —                 | h              | height (pixels)        | `display h 1080`                   |
+| —                 | top            | gap on top (pixels)    | `display top 96`                   |
+| —                 | bottom         | gap on bottom (pixels) | `display bottom 48`                |
+| —                 | left           | gap on left (pixels)   | `display left 48`                  |
+| —                 | right          | gap on right (pixels)  | `display right 48`                 |
+| —                 | nogaps         | —                      | `display nogaps`                   |
+| —                 | primary        | —                      | `display primary`                  |
+| warp_pointer      | yes / no       | —                      | `warp_pointer no`                  |
+| do_rc             | yes / no       | —                      | `do_rc yes`                        |
+| log_windows       | yes / no       | —                      | `log_windows no`                   |
+| per_display_cycle | yes / no       | —                      | `log_windows no`                   |
+| padding           | 0, 1, 2, ...   | —                      | `padding 16`                       |
 
 ---
 
@@ -62,11 +64,13 @@ We use suprbind to bind keys to actions. When a key is bound the keybind is used
 | Spawn                     | `>>`   |
 | Close window              | `<<`   |
 | Exit glass                | `<<<`  |
+| Reload config             | `reload` |
 | Cycle windows             | `cycle` |
-| Maximize focused  (mono)  | `panel` |
+| Maximize focused  (mono)  | `mono` |
 | Fullscreen focused        | `fullscreen` |
 | Switch viewport           | `1`, `2`, `3`, … |
 | Toggle panel              | `panel` |
+
 
 
 > Viewport numbers correspond to their numeric index.
