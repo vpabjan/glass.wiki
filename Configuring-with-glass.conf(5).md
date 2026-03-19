@@ -66,8 +66,9 @@ We use suprbind to bind keys to actions. When a key is bound the keybind is used
 | Exit glass                | `<<<`  |
 | Reload config             | `reload` |
 | Cycle windows             | `cycle` |
-| Maximize focused  (mono)  | `mono` |
+| Mono focused              | `mono` |
 | Fullscreen focused        | `fullscreen` |
+| Free focused              | `free` |
 | Switch viewport           | `1`, `2`, `3`, … |
 | Toggle panel              | `panel` |
 
