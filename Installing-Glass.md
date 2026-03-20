@@ -9,18 +9,18 @@ Check the [Dependencies](https://github.com/vpabjan/glass/wiki/Dependencies) wik
 git clone https://github.com/vpabjan/glass.git
 cd glass
 
-# Apply necessary permissions
+# Apply necessary permissions (should not be necessary)
 
-chmod +x build.sh
-chmod +x install.sh
+chmod +x build
+chmod +x install
 
 # Build glass and glassbg
-./build.sh
+./build
 
 # Install glass (system-wide install)
-sudo ./install.sh 
+sudo ./install 
 # or (system-wide install for non sudo users)
-doas ./install.sh 
+doas ./install 
 ```
 
 That is all. After that your display manager should recognize glass as an XSession, thus it should be available as an option in your display manager. This may require a reboot.
