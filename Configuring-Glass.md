@@ -1,0 +1,3 @@
+To configure glass(1) or other related binaries the `~/.glass/glass.conf` (`~/var/lib/glass/default/glass.conf` if not found) file is used. The file may be configured manually by hand [Configuring-with-glass.conf(5)](https://github.com/vpabjan/glass/wiki/Configuring-with-glass.conf(5)) or by simply typing `glassconfig` into the terminal, this provides a TUI to change settings.
+
+It is recommended that you probably use glassconfig(1).
