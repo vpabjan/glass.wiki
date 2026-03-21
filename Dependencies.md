@@ -1,7 +1,7 @@
 # TLDR
 
 glass requires:
-Xorg (X11), libX11, libxcb, glibc
+Xorg (X11), libX11, libxcb, glibc, ncurses
 (plus standard X11 auth libraries)
 
 ## Runtime
