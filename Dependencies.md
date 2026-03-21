@@ -12,6 +12,7 @@ Xorg (X11), libX11, libxcb, glibc
 - libXau
 - libXdmcp
 - libc
+- libncurses
 
 ## Implicit
 - linux-vdso
