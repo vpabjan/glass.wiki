@@ -1,6 +1,4 @@
-# Glass wiki
-
-## [Home](https://github.com/vpabjan/glass/wiki)
+# [Glass wiki](https://github.com/vpabjan/glass/wiki)
 
 ## Info
 
