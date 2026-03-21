@@ -4,6 +4,10 @@ This page documents the available commands and syntax used in `glass.conf`.
 
 ---
 
+Before you proceed to read this article consider simply using the **glassconfig** tool.
+
+---
+
 # General command syntax
 
 | Command           | First argument | Second argument        | Example usage                      |
