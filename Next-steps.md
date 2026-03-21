@@ -1,6 +1,7 @@
 If you have just followed the install guide, this is for you.
 
 Check out these pages to configure Glass properly before using it:
+- [Configuring Glass](https://github.com/vpabjan/glass/wiki/Configuring-Glass)
 - [Configuring glass.conf(5)](https://github.com/vpabjan/glass/wiki/Configuring-with-glass.conf(5))
 - [Configuring rc.sh(5)](https://github.com/vpabjan/glass/wiki/Configuring-rc.sh(5))
 - [Maintaining glass(1)](https://github.com/vpabjan/glass/wiki/Maintaining-glass(1))
